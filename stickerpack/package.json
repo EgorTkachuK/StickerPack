@@ -12,15 +12,17 @@
     "prop-types": "^15.8.1",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "react-scripts": "^5.0.1",
     "styled-components": "^6.1.19",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "npx parcel public/index.html",
-    "build": "parcel build public/index.html --no-cache --public-url /StickerPack/",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist",
-    "eject": "react-scripts eject"
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+"predeploy": "npm run build",
+  "deploy":   "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
