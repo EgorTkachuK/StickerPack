@@ -1,0 +1,46 @@
+{
+  "name": "sickerpack",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "https://egortkachuk.github.io/StickerPack/",
+  "dependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.6.4",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^13.5.0",
+    "parcel": "^2.15.4",
+    "prop-types": "^15.8.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "styled-components": "^6.1.19",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "npx parcel public/index.html",
+    "build": "parcel build public/index.html --no-cache --public-url /StickerPack/",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
